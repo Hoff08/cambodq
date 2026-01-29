@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambo Agency - Grid Final 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --purple: #8A2BE2; 
+            --bg: #000000;
+            --card-bg: #0A0A0A;
+            --text: #ffffff;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); display: flex; justify-content: center; padding: 40px 20px; color: var(--text); }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 340px);
+            grid-gap: 15px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            aspect-ratio: 1 / 1;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 35px;
+            transition: all 0.3s ease;
+        }
+
+        /* --- CLASSES DE POSICIONAMENTO DINÂMICO --- */
+        .top-left { justify-content: flex-start; align-items: flex-start; text-align: left; }
+        .top-right { justify-content: flex-start; align-items: flex-end; text-align: right; }
+        .center { justify-content: center; align-items: center; text-align: center; }
+        .bottom-left { justify-content: flex-end; align-items: flex-start; text-align: left; }
+        .bottom-right { justify-content: flex-end; align-items: flex-end; text-align: right; }
+        .mid-right { justify-content: center; align-items: flex-end; text-align: right; }
+
+        .card h2 { font-size: 1.6rem; line-height: 1.1; font-weight: 900; z-index: 10; position: relative; text-transform: uppercase; }
+        .box { background: var(--purple); padding: 2px 10px; display: inline-block; margin-top: 5px; }
+        .purple-text { color: var(--purple); }
+
+        /* --- IMAGENS DE FUNDO --- */
+        .img-fundo {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background-size: cover;
+            background-position: center;
+            z-index: 1;
+            filter: brightness(0.35) grayscale(100%);
+            transition: 0.6s ease;
+        }
+
+        /* Efeito de destaque ao passar o mouse */
+        .card:hover .img-fundo { filter: brightness(0.5) grayscale(0%); transform: scale(1.08); }
+        .card:hover { border-color: var(--purple); box-shadow: 0 0 20px rgba(138, 43, 226, 0.2); }
+
+        /* Estilo para Posts sem imagem (Destaque) */
+        .card-brand { background: var(--purple); border: none; }
+    </style>
+</head>
+<body>
+
+    <div class="grid-container">
+
+        <div class="card bottom-left">
+            <h2>Não é postar.<br><span class="box">É Posicionar.</span></h2>
+            <div class="img-fundo" style="background-image: url('URL_AQUI');"></div>
+        </div>
+
+        <div class="card center">
+            <h2 style="font-size: 5.5rem; margin-bottom: 0;">3s</h2>
+            <p style="z-index: 10; color: var(--purple); font-weight: bold; letter-spacing: 3px;">ATENÇÃO</p>
+            <div class="img-fundo" style="background-image: url('URL_AQUI');"></div>
+        </div>
+
+        <div class="card top-right">
+            <h2>O invisível<br><span class="purple-text">Vende.</span></h2>
+            <div class="img-fundo" style="background-image: url('URL_AQUI');"></div>
+        </div>
+
+        <div class="card mid-right">
+            <h2>Design é<br><span class="box">Dados.</span></h2>
+            <div class="img-fundo" style="background-image: url('URL_AQUI');"></div>
+        </div>
+
+        <div class="card center">
+            <h2>O custo do<br><span class="purple-text">"Eu Acho".</span></h2>
+            <div class="img-fundo" style="background-image: url('URL_AQUI');"></div>
+        </div>
+
+        <div class="card top-left">
+            <h2>IA não substitui.<br><span class="box">Escala.</span></h2>
+            <div class="img-fundo" style="background-image: url('URL_AQUI');"></div>
+        </div>
+
+        <div class="card bottom-right">
+            <h2>Falta de<br><span class="purple-text">Estratégia.</span></h2>
+            <div class="img-fundo" style="background-image: url('URL_AQUI');"></div>
+        </div>
+
+        <div class="card card-brand center">
+            <div style="font-size: 3rem; color: white; margin-bottom: 10px;">↗</div>
+            <h2 style="font-size: 2.2rem; color: white;">Escala é<br>Engenharia.</h2>
+        </div>
+
+        <div class="card top-left">
+            <h2>Cambo 2026<br><span class="box">Começa Hoje.</span></h2>
+            <div class="img-fundo" style="background-image: url('URL_AQUI');"></div>
+        </div>
+
+    </div>
+
+</body>
+</html>
